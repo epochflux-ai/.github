@@ -44,3 +44,4 @@
 - [Amazon's checkout-free stores reportedly needed human help 70% of the time](https://epochflux.hashnode.dev/amazon-s-checkout-free-stores-reportedly-needed-human-help-70-of-the-time)
 - [Klarna swapped 700 support agents for an AI bot, then hired people again](https://epochflux.hashnode.dev/klarna-swapped-700-support-agents-for-an-ai-bot-then-hired-people-again)
 - [Stop chatting with AI and give it a job](https://epochflux.hashnode.dev/stop-chatting-with-ai-and-give-it-a-job)
+- [Stop Letting AI Agents Architect Your Stack: What Happens When a Junior Dev Builds an Enterprise Chatbot With AI](https://epochflux.hashnode.dev/stop-letting-ai-agents-architect-your-stack)
