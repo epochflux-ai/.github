@@ -29,3 +29,18 @@
 - [Apple Quality Detection with YOLO (Offline Orchard Grading)](https://epochflux.com/case-studies/case-study-for-apple-quality-detection)
 - [ANPR License Plate Recognition & Real-Time OCR](https://epochflux.com/case-studies/case-studies-for-anpr)
 - [Real-Time 3D Facial Landmark Detection (468 Points)](https://epochflux.com/case-studies/case-study-for-facial-landmark-detection)
+
+---
+
+## Technical Writing & Engineering Notes
+
+- Publication: [EpochFlux Engineering on Hashnode](https://epochflux.hashnode.dev/)
+- Models & Spaces: [EpochFlux on Hugging Face](https://huggingface.co/epochflux)
+
+### Recent Articles
+
+- [95% of company AI projects fail, and the AI usually isn't why](https://epochflux.hashnode.dev/95-of-company-ai-projects-fail-and-the-ai-usually-isn-t-why)
+- [A chatbot agreed to sell a $60,000 SUV for $1. Would yours?](https://epochflux.hashnode.dev/a-chatbot-agreed-to-sell-a-60-000-suv-for-1-would-yours)
+- [Amazon's checkout-free stores reportedly needed human help 70% of the time](https://epochflux.hashnode.dev/amazon-s-checkout-free-stores-reportedly-needed-human-help-70-of-the-time)
+- [Klarna swapped 700 support agents for an AI bot, then hired people again](https://epochflux.hashnode.dev/klarna-swapped-700-support-agents-for-an-ai-bot-then-hired-people-again)
+- [Stop chatting with AI and give it a job](https://epochflux.hashnode.dev/stop-chatting-with-ai-and-give-it-a-job)
